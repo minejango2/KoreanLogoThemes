@@ -45,8 +45,8 @@ public class KoreanLogoThemes : ModSystem
         // 칼라미티 모드 바닐라 음악 애드온
         if (config.ChangeLogoCalamityVanillaMusic)
         {
-            targets.Add(("UnCalamityModMusic", "UnCalamityModMusic.Content.Menus.ResurrectionMenu", "Logo", "KoreanLogoThemes/Assets/Textures/CalamityLogoResurrectionKor"));
-            targets.Add(("UnCalamityModMusic", "UnCalamityModMusic.Content.Menus.MemoryMenu", "Logo", "KoreanLogoThemes/Assets/Textures/CalamityLogoMemoryKor"));
+            targets.Add(("UnCalamityModMusic", "UnCalamityModMusic.Content.Menus.Menu1_Resurrection", "Logo", "KoreanLogoThemes/Assets/Textures/CalamityLogoResurrectionKor"));
+            targets.Add(("UnCalamityModMusic", "UnCalamityModMusic.Content.Menus.Menu2_Memory", "Logo", "KoreanLogoThemes/Assets/Textures/CalamityLogoMemoryKor"));
         }
 
         // 인페르넘
