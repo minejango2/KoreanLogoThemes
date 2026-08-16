@@ -58,18 +58,18 @@ Configs: {
 		}
 
 		ChangeLogoAA: {
-			Label: Change Logo A A
-			Tooltip: ""
+			Label: 에인션츠 어웨이큰드 로고 교체
+			Tooltip: 끌 경우 로고를 한글로 교체하지 않습니다.
 		}
 
 		ChangeLogoSpiritReforged: {
-			Label: Change Logo Spirit Reforged
-			Tooltip: ""
+			Label: 스피릿 리포지드 로고 교체
+			Tooltip: 끌 경우 로고를 한글로 교체하지 않습니다.
 		}
 
 		ChangeLogoFrostburn: {
-			Label: Change Logo Frostburn
-			Tooltip: ""
+			Label: 프로스트번 로고 교체
+			Tooltip: 끌 경우 로고를 한글로 교체하지 않습니다.
 		}
 	}
 }
