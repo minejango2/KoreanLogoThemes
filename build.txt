@@ -1,4 +1,4 @@
-displayName = Korean Logos for Main Menu Themes
+displayName = 한글 로고 테마 (Korean Logo Themes)
 author = 테라리아유저, mine_jango
-version = 1.1.1
+version = 1.3.1
 side = Client
