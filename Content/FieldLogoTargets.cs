@@ -4,8 +4,7 @@ namespace KoreanLogoThemes.Content;
 
 internal static class FieldLogoTargets
 {
-    public static List<(string ModName, string TypeName, string FieldName, string AssetPath)> Get(
-        KoreanLogoThemesConfig config)
+    public static List<(string ModName, string TypeName, string FieldName, string AssetPath)> Get(KoreanLogoThemesConfig config)
     {
         var targets = new List<(string ModName, string TypeName, string FieldName, string AssetPath)>();
 
@@ -14,7 +13,7 @@ internal static class FieldLogoTargets
         {
             targets.Add((
                 "CalamityOverhaul",
-                "CalamityOverhaul.Content.UIs.MainMenuOverUIs.AcknowledgmentUI",
+                "CalamityOverhaul.Content.MainMenus.Overs.AcknowledgmentUI",
                 "Logo",
                 "KoreanLogoThemes/Assets/Textures/CalamityOverhaulLogoKor"
             ));

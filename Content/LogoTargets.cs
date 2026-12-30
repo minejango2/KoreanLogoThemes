@@ -4,8 +4,7 @@ namespace KoreanLogoThemes.Content;
 
 internal static class LogoTargets
 {
-    public static List<(string ModName, string TypeName, string PropName, string AssetPath)> Get(
-        KoreanLogoThemesConfig config)
+    public static List<(string ModName, string TypeName, string PropName, string AssetPath)> Get(KoreanLogoThemesConfig config)
     {
         var targets = new List<(string ModName, string TypeName, string PropName, string AssetPath)>();
 
@@ -64,24 +63,6 @@ internal static class LogoTargets
                 "CatalystMod.Content.MainMenus.AstrageldonStyle",
                 "Logo",
                 "KoreanLogoThemes/Assets/Textures/CatalystLogoKor"
-            ));
-        }
-
-        // 파르고
-        if (config.ChangeLogoFargo)
-        {
-            targets.Add((
-                "FargowiltasSouls",
-                "FargowiltasSouls.Content.UI.FargoMenuScreen",
-                "Logo",
-                "KoreanLogoThemes/Assets/Textures/FargoLogoKor"
-            ));
-
-            targets.Add((
-                "FargowiltasSouls",
-                "FargowiltasSouls.Content.UI.FargoMenuScreen",
-                "LogoGlow",
-                "KoreanLogoThemes/Assets/Textures/FargoLogoGlowKor"
             ));
         }
 

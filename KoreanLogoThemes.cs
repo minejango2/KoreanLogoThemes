@@ -105,6 +105,14 @@ public class KoreanLogoThemes : ModSystem
                     logoILHookList[("EntropyExtraMusic.Content.EntropyExtraMusicMenu", "PreDrawLogo")] = hook;
             }
         }
+
+        // 파르고
+        if (config.ChangeLogoFargo && ModLoader.TryGetMod("FargowiltasSouls", out var fargo))
+        {
+            var hook = FargoLogo.TryHook(fargo);
+            if (hook != null)
+                logoILHookList[("FargowiltasSouls.Content.UI.MainMenus.FargoMenuScreen", "PreDrawLogo")] = hook;
+        }
         
         // 스피릿 리포지드
         if (config.ChangeLogoSpiritReforged)
@@ -115,6 +123,31 @@ public class KoreanLogoThemes : ModSystem
                 if (hook != null)
                 {
                     logoILHookList[("SpiritReforged.Common.Visuals.SpiritLogo", "LoadAssets")] = hook;
+                }
+            }
+        }
+        
+        // 칼라미티 오버홀
+        if (config.ChangeLogoCalamityOverhaul)
+        {
+            if (ModLoader.TryGetMod("CalamityOverhaul", out var calamityOverhaul))
+            {
+                var shenyoHook = CalamityOverhaulTitle.TryHook(calamityOverhaul,
+                    "CalamityOverhaul.Content.MainMenus.Shenyo.ShenyoMenuButtons");
+
+                if (shenyoHook != null)
+                {
+                    logoILHookList[("CalamityOverhaul.Content.MainMenus.Shenyo.ShenyoMenuButtons", "DrawTitle")] =
+                        shenyoHook;
+                }
+
+                var himayoHook = CalamityOverhaulTitle.TryHook(calamityOverhaul,
+                    "CalamityOverhaul.Content.MainMenus.Himayo.HimayoMenuButtons");
+
+                if (himayoHook != null)
+                {
+                    logoILHookList[("CalamityOverhaul.Content.MainMenus.Himayo.HimayoMenuButtons", "DrawTitle")] =
+                        himayoHook;
                 }
             }
         }
